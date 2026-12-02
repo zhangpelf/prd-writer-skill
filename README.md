@@ -1,3 +1,5 @@
+[![SkillHub](https://img.shields.io/badge/SkillHub-67%2B%20Downloads-orange?style=flat-square)](https://skillhub.cn/skills/user_7e6ec712/prd-writer-skill) [![TRACE](https://img.shields.io/badge/TRACE%20Score-4.7%20%2F%205.0-brightgreen?style=flat-square)](https://skillhub.cn/skills/user_7e6ec712/prd-writer-skill) — **[👉 在 SkillHub 一键安装本 Skill](https://skillhub.cn/skills/user_7e6ec712/prd-writer-skill)**
+
 <div align="center">
 
 # 📋 prd-writer-skill
